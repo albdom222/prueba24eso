@@ -1,0 +1,88 @@
+<!-- =========================
+ARCHIVO 2: premio.html
+“Has ganado un iPhone”
+Para enseñar ingeniería social
+========================= -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¡¡ENHORABUENA!!</title>
+
+<style>
+body{
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+    padding-top:60px;
+}
+
+.card{
+    background:#222;
+    max-width:700px;
+    margin:auto;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+h1{
+    color:#00ff99;
+    font-size:3rem;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 40px;
+    border:none;
+    border-radius:10px;
+    font-size:1.2rem;
+    cursor:pointer;
+}
+
+.fake{
+    margin-top:30px;
+    display:none;
+    color:#ff5555;
+    font-size:1.3rem;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎉 ¡HAS GANADO UN iPHONE 17! 🎉</h1>
+
+    <p>
+        Has sido seleccionado aleatoriamente entre los alumnos del instituto.
+    </p>
+
+    <button onclick="mostrar()">RECLAMAR PREMIO</button>
+
+    <div class="fake" id="mensaje">
+        😅 Esto era una simulación.<br><br>
+
+        Los estafadores usan:
+        <ul style="text-align:left; display:inline-block;">
+            <li>Premios falsos</li>
+            <li>Urgencia</li>
+            <li>Clicks rápidos</li>
+            <li>Emociones</li>
+        </ul>
+
+        Nunca pulses enlaces sospechosos.
+    </div>
+</div>
+
+<script>
+function mostrar(){
+    document.getElementById("mensaje").style.display = "block";
+}
+</script>
+
+</body>
+</html>
